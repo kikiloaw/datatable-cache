@@ -6,8 +6,8 @@ export default defineConfig({
     build: {
         lib: {
             entry: './index.js',
-            name: 'FahadSelect',
-            fileName: 'fahad-select',
+            name: 'DatatableVue3Cache',
+            fileName: 'datatable-vue3-cache',
         },
         rollupOptions: {
             external: ['vue', 'axios', 'lodash'], // Change to 'lodash'
