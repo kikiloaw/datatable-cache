@@ -1,10 +1,13 @@
 {
   "name": "datatable-vue3-cache",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A datatable caching component",
   "main": "dist/datatable-vue3-cache.umd.js",
   "module": "dist/datatable-vue3-cache.mjs",
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "vite build"
@@ -32,13 +35,14 @@
     "vite": "^5.4.14"
   },
   "dependencies": {
-    "pdfmake": "^0.2.7",
-    "datatables.net-vue3": "^3.0.4",
-    "datatables.net-dt": "^2.2.2",
     "datatables.net-buttons-dt": "^3.2.2",
+    "datatables.net-dt": "^2.2.2",
     "datatables.net-fixedcolumns-dt": "^5.0.4",
     "datatables.net-fixedheader-dt": "^4.0.1",
     "datatables.net-responsive-dt": "^3.0.3",
-    "datatables.net-select-dt": "^3.0.0"
+    "datatables.net-select-dt": "^3.0.0",
+    "datatables.net-vue3": "^3.0.4",
+    "jszip": "^3.10.1",
+    "pdfmake": "^0.2.7"
   }
 }

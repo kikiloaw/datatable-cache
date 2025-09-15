@@ -6,7 +6,7 @@
 - **Data Caching**: Intelligent caching system for table data with smart cache keys
 - **Server-side Processing**: AJAX data loading with caching optimization
 - **Advanced Table Features**: Sorting, searching, pagination, fixed columns/headers
-- **Export Capabilities**: PDF, CSV, copy with customizable formatting
+- **Export Capabilities**: PDF, CSV, copy with customizable formatting and now excelHtml5, excel
 - **Performance Optimized**: Built-in optimizations for handling large amounts of data
 - **Cache Management**: Methods to append, update, delete, and clear cached data
 - **Grouping & Totals**: Built-in support for grouped data with automatic totals
@@ -16,6 +16,10 @@
 ```bash
 npm install datatable-vue3-cache@latest
 ```
+
+## New Export added
+now excelHtml5, excel
+
 
 ## Basic Usage
 

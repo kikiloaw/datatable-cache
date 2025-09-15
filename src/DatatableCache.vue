@@ -37,7 +37,9 @@ import 'datatables.net-fixedheader-dt';
 import 'datatables.net-responsive-dt';
 import 'datatables.net-select-dt';
 
-
+// ✅ Proper fix for JSZip
+import JSZip from 'jszip';
+window.JSZip = JSZip;
 
 const table = ref();
 const current_key = ref(null)
